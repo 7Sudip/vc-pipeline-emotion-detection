@@ -1,0 +1,6 @@
+[core]
+    remote = dvcremote
+['remote "myremote"']
+    url = C:\Users\sudip\AppData\Local\Temp
+['remote "dvcremote"']
+    url = C:\Users\sudip\AppData\Local\Temp\dvc_storage
